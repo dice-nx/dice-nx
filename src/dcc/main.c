@@ -555,7 +555,7 @@ char *xav[];
                                 remove(ErrFile);
                             ErrFile = ptr;
                             ErrFileIsTmp = 0;
-                            sprintf(ErrOptStr, " -E%c %s", errtype, ptr);
+                            sprintf(ErrOptStr, " -F%c %s", errtype, ptr);
                         } else {
                             printf("unable to append to %s\n", ptr);
                         }
