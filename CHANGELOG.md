@@ -20,6 +20,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- *dcc* now passes the correct option to its tools when you use `-F` to
+  append diagnostics to a file (#12).
 - Fix unterminated string buffer in dc1 error handling routine (#28)
 - dupdate change to support wildcards broke Kickstart 1.3 compatibility
 - *dcpp* evaluated every `#if` constant as a signed 32-bit value: a constant
